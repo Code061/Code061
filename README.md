@@ -1,64 +1,123 @@
-# 👋 Hi, I'm Patnam Sai Hari Vardhan
+Patnam Sai Hari Vardhan
 
-🎓 B.Tech in Computer Science (AI & ML) | 💻 Tech Enthusiast | 🚀 Aspiring AI/ML & Full-Stack Developer  
+AI & Machine Learning Engineer | Software Developer | Full-Stack Developer
+Hyderabad, India
+📧 saiharivardhan812@gmail.com
 
-I am a passionate Computer Science student with a strong interest in **Artificial Intelligence, Machine Learning, Web Development, and Emerging Technologies**.  
-I love solving real-world problems, building impactful solutions, and continuously learning to grow as a developer.  
+🔗 https://github.com/Code061
 
----
+🔗 https://linkedin.com/in/saiharivardhanpatnam
 
-## 🛠️ Skills  
+Professional Summary
 
-- **Languages:** Python, SQL, HTML, CSS, JavaScript, C, Java (Basics)  
-- **Frameworks & Libraries:** NumPy, OpenCV, TensorFlow, Scikit-learn, Streamlit  
-- **Web Development:** MERN Stack (MongoDB, Express.js, React.js, Node.js)  
-- **Tools & Platforms:** MySQL, GitHub, Jupyter Notebook, VS Code, PyCharm  
-- **Soft Skills:** Teamwork, Collaboration, Problem-Solving, Analytical Thinking, Adaptability  
+B.Tech (2025) graduate in Artificial Intelligence & Machine Learning with hands-on experience in building machine learning models, deep learning systems, and full-stack web applications. Strong foundation in Python, data structures, backend development, and AI model optimization.
 
----
+Experienced in developing real-time AI systems, REST APIs, and scalable applications. Passionate about solving real-world problems using data-driven and production-ready solutions.
 
-## 📂 Projects  
+Core Competencies
 
-- [🌸 Iris Classification](https://github.com/Code061/iris-classificaton)  
-  ML model to classify iris flower species. (NumPy, TensorFlow)  
+Programming: Python, Java, C
+AI/ML: TensorFlow, Keras, PyTorch, Scikit-learn, OpenCV, NLP
+Web Development: Django, MERN Stack (MongoDB, Express.js, React, Node.js), HTML, CSS, JavaScript
+Databases: MySQL, Oracle DB, MongoDB
+Tools & Practices: Git, GitHub, CI/CD, REST APIs, Agile, SDLC
+Platforms: VS Code, PyCharm, Jupyter, Google Colab
 
-- [🎬 Movie Recommendation System](https://github.com/Code061/movie-recomendation)  
-  Recommends movies based on user reviews using ML algorithms. (Python, Pandas, Scikit-learn)  
+Key Projects
+Skin Cancer Detection System
 
-- [🩺 Skin Cancer Detection](https://github.com/Code061/Skin-Cancer-Prediction)  
-  Detects skin cancer from images using CNNs and TensorFlow with Streamlit UI.  
+Built a deep learning-based medical image classification model using TensorFlow
 
-- [📷 Identifying Objects](https://github.com/Code061/Identifying-Objects)  
-  Real-time object detection using YOLOv8.  
+Implemented preprocessing, augmentation, and validation pipelines
 
----
+Integrated Streamlit UI for real-time predictions
 
-## 📜 Certifications  
+Focused on improving model accuracy and reliability
 
-- Generative AI – Google for Developers  
-- AI-ML Internship – Google for Developers  
-- AI Mastery – Udemy  
-- Artificial Intelligence Fundamentals – IBM  
-- Practical Machine Learning – Johns Hopkins University  
-- Introduction to Natural Language Processing  
+Real-Time Object Detection System (YOLOv8)
 
----
+Developed live object detection system using computer vision
 
-## 🏆 Achievements  
+Optimized inference speed and detection accuracy
 
-- Participant in **national-level hackathons** (MoveAI Hackathon 2024)  
-- Secretary – **Gamers Club (SPHN)**  
-- Served as **Class Representative (CR)** for 4 semesters  
-- Active participant in hackathons, ideathons, and workshops  
+Designed efficient real-time video processing pipeline
 
----
+Django Blogging Platform with Google API Integration
 
-## 📫 Connect with Me  
+Built scalable blogging application using Django
 
-- 📧 Email: [saiharivardhan812@gmail.com](mailto:saiharivardhan812@gmail.com)  
-- 💼 LinkedIn: [linkedin.com/in/saiharivardhanpatnam](https://www.linkedin.com/in/saiharivardhanpatnam/)  
-- 🖥️ GitHub: [github.com/Code061](https://github.com/Code061)  
+Integrated Google Blogger API with secure OAuth authentication
 
----
+Implemented REST APIs and caching mechanisms
 
-⭐️ *“Always curious, always building – turning ideas into impactful solutions.”*  
+MERN Stack E-Commerce Application
+
+Developed full-stack e-commerce platform
+
+Designed secure authentication and custom APIs
+
+Applied industry best practices under EY GDS & AICTE mentorship
+
+Internship Experience
+
+AI Intern – PeopleTech
+
+Worked on generative AI tools and prompt engineering
+
+Evaluated AI model behavior and optimized output performance
+
+Machine Learning Intern – Bharat Internship
+
+Built Movie Recommendation System and Iris Classification model
+
+Performed data preprocessing, training, and evaluation
+
+AICTE AI-ML Virtual Internship
+
+Completed AI/ML implementation-based training
+
+Gained hands-on exposure to software development lifecycle
+
+Python Full Stack Trainee – QSpiders
+
+Training in Python, Django, SQL, and frontend technologies
+
+Developing end-to-end web applications
+
+Certifications
+
+Generative AI – Microsoft
+
+Artificial Intelligence Fundamentals – IBM
+
+Practical Machine Learning – Johns Hopkins University
+
+Natural Language Processing – Great Learning
+
+Java Foundations – Oracle Academy
+
+AI Job Simulation – Cognizant
+
+Leadership & Achievements
+
+Runner-Up – National Level Move AI Hackathon (2024)
+
+Secretary – Gamers Club (SPHN)
+
+Class Representative (4 semesters)
+
+Active participant in hackathons and technical events
+
+Currently Seeking
+
+Entry-level opportunities in:
+
+AI / ML Engineering
+
+Software Development
+
+Full-Stack Development
+
+Backend Engineering
+
+Open to full-time roles and challenging environments where I can contribute, learn, and grow as a developer.
