@@ -1,123 +1,134 @@
-Patnam Sai Hari Vardhan
+<h1 align="center">Hi 👋, I'm Patnam Sai Hari Vardhan</h1>
+<h3 align="center">AI & Machine Learning Engineer | Software Developer | Full-Stack Developer</h3>
 
-AI & Machine Learning Engineer | Software Developer | Full-Stack Developer
-Hyderabad, India
-📧 saiharivardhan812@gmail.com
+<p align="center">
+📍 Hyderabad, India <br>
+📧 saiharivardhan812@gmail.com <br>
+🔗 <a href="https://github.com/Code061">GitHub</a> |
+🔗 <a href="https://linkedin.com/in/saiharivardhanpatnam">LinkedIn</a>
+</p>
 
-🔗 https://github.com/Code061
+---
 
-🔗 https://linkedin.com/in/saiharivardhanpatnam
+## 🧾 Professional Summary
 
-Professional Summary
+Artificial Intelligence & Machine Learning graduate (B.Tech 2025) with hands-on experience in deep learning systems, real-time AI applications, and full-stack web platforms.
 
-B.Tech (2025) graduate in Artificial Intelligence & Machine Learning with hands-on experience in building machine learning models, deep learning systems, and full-stack web applications. Strong foundation in Python, data structures, backend development, and AI model optimization.
+Strong foundation in Python, backend development, and scalable system design. Passionate about building intelligent, production-ready applications that solve real-world problems.
 
-Experienced in developing real-time AI systems, REST APIs, and scalable applications. Passionate about solving real-world problems using data-driven and production-ready solutions.
+Currently seeking entry-level opportunities in AI/ML Engineering and Software Development.
 
-Core Competencies
+---
 
-Programming: Python, Java, C
-AI/ML: TensorFlow, Keras, PyTorch, Scikit-learn, OpenCV, NLP
-Web Development: Django, MERN Stack (MongoDB, Express.js, React, Node.js), HTML, CSS, JavaScript
-Databases: MySQL, Oracle DB, MongoDB
-Tools & Practices: Git, GitHub, CI/CD, REST APIs, Agile, SDLC
-Platforms: VS Code, PyCharm, Jupyter, Google Colab
+## 🛠 Technical Skills
 
-Key Projects
-Skin Cancer Detection System
+### 💻 Programming
+- Python  
+- Java  
+- C  
 
-Built a deep learning-based medical image classification model using TensorFlow
+### 🧠 AI & Machine Learning
+- TensorFlow  
+- Keras  
+- PyTorch  
+- Scikit-learn  
+- OpenCV  
+- NumPy, Pandas, Matplotlib  
+- NLP  
 
-Implemented preprocessing, augmentation, and validation pipelines
+### 🌐 Web Development
+- Django  
+- MERN Stack (MongoDB, Express.js, React, Node.js)  
+- HTML, CSS, JavaScript  
+- REST APIs  
 
-Integrated Streamlit UI for real-time predictions
+### 🗄 Databases
+- MySQL  
+- Oracle DB  
+- MongoDB  
 
-Focused on improving model accuracy and reliability
+### ⚙ Tools & Practices
+- Git & GitHub  
+- CI/CD  
+- Agile & Scrum  
+- SDLC  
+- VS Code, PyCharm, Jupyter, Google Colab  
 
-Real-Time Object Detection System (YOLOv8)
+---
 
-Developed live object detection system using computer vision
+## 🚀 Projects
 
-Optimized inference speed and detection accuracy
+### 🧬 Skin Cancer Detection System
+- Built deep learning-based medical image classifier using TensorFlow  
+- Implemented preprocessing and augmentation pipelines  
+- Integrated Streamlit interface for real-time predictions  
+- Improved model performance through validation techniques  
 
-Designed efficient real-time video processing pipeline
+---
 
-Django Blogging Platform with Google API Integration
+### 🎯 Real-Time Object Detection (YOLOv8)
+- Developed live object detection system using computer vision  
+- Optimized inference speed and detection accuracy  
+- Designed real-time video processing pipeline  
 
-Built scalable blogging application using Django
+---
 
-Integrated Google Blogger API with secure OAuth authentication
+### 📝 Django Blogging Platform with Google API
+- Built scalable Django application  
+- Integrated Google Blogger API with secure OAuth authentication  
+- Implemented REST APIs and caching mechanisms  
 
-Implemented REST APIs and caching mechanisms
+---
 
-MERN Stack E-Commerce Application
+### 🛒 MERN Stack E-Commerce Application
+- Developed full-stack e-commerce platform  
+- Implemented authentication and custom APIs  
+- Applied industry best practices under EY GDS & AICTE mentorship  
 
-Developed full-stack e-commerce platform
+---
 
-Designed secure authentication and custom APIs
+## 💼 Internship Experience
 
-Applied industry best practices under EY GDS & AICTE mentorship
+**AI Intern – PeopleTech**
+- Worked on generative AI tools and prompt engineering  
+- Optimized AI-generated content performance  
 
-Internship Experience
+**Machine Learning Intern – Bharat Internship**
+- Developed Movie Recommendation System  
+- Built Iris Classification model  
 
-AI Intern – PeopleTech
+**AICTE AI-ML Virtual Internship**
+- Completed AI/ML implementation-focused training  
 
-Worked on generative AI tools and prompt engineering
+**Python Full Stack Trainee – QSpiders**
+- Training in Python, Django, SQL, and frontend integration  
 
-Evaluated AI model behavior and optimized output performance
+---
 
-Machine Learning Intern – Bharat Internship
+## 🏆 Achievements
 
-Built Movie Recommendation System and Iris Classification model
+- 🥈 Runner-Up – National Level Move AI Hackathon (2024)  
+- 🎮 Secretary – Gamers Club (SPHN)  
+- 👨‍🏫 Class Representative (4 semesters)  
+- 💡 Active participant in technical hackathons  
 
-Performed data preprocessing, training, and evaluation
+---
 
-AICTE AI-ML Virtual Internship
+## 🎯 Currently Focused On
 
-Completed AI/ML implementation-based training
+- Advanced Data Structures & Algorithms  
+- Production-ready AI Systems  
+- Backend Architecture  
+- DevOps & Deployment  
 
-Gained hands-on exposure to software development lifecycle
+---
 
-Python Full Stack Trainee – QSpiders
+## 🤝 Open to Opportunities
 
-Training in Python, Django, SQL, and frontend technologies
+Actively looking for roles in:
+- AI / Machine Learning Engineering  
+- Software Development  
+- Backend Development  
+- Full-Stack Development  
 
-Developing end-to-end web applications
-
-Certifications
-
-Generative AI – Microsoft
-
-Artificial Intelligence Fundamentals – IBM
-
-Practical Machine Learning – Johns Hopkins University
-
-Natural Language Processing – Great Learning
-
-Java Foundations – Oracle Academy
-
-AI Job Simulation – Cognizant
-
-Leadership & Achievements
-
-Runner-Up – National Level Move AI Hackathon (2024)
-
-Secretary – Gamers Club (SPHN)
-
-Class Representative (4 semesters)
-
-Active participant in hackathons and technical events
-
-Currently Seeking
-
-Entry-level opportunities in:
-
-AI / ML Engineering
-
-Software Development
-
-Full-Stack Development
-
-Backend Engineering
-
-Open to full-time roles and challenging environments where I can contribute, learn, and grow as a developer.
+Let’s connect and build impactful technology 🚀
